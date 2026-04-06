@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woo's Grill</title>
+    <!-- Pour avoir accès à bootstrap 1er Lien -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap Icons for social icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+    <!-- First step mettre container fluid pour étaler sur toute la surface -->
+    <div class="container-fluid">
+       <nav class="navbar navbar-expand-lg bg-dark">
+        <div class="container-fluid">
+         <a class="navbar-brand text-white fw-bold" href="#">Woo's Grill</a>
+         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+             <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <!-- pour changer la position de la barre de navigation -->
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+<a class="nav-link active text-white" aria-current="page" href="#accueil">Accueil</a>
+                </li>
+                 <li class="nav-item">
+                 <a class="nav-link text-white" href="#menu">Menu</a>
+                </li>
+                <li class="nav-item">
+                 <a class="nav-link text-white" href="#apropos">A Propos</a>
+                </li>
+                 <li class="nav-item">
+                  <a class="nav-link text-white" href="#contact">Contact</a>
+                 </li>
+                 <li class="nav-item position-relative">
+                  <a class="nav-link text-white position-relative" href="#panier">
+                    <i class="bi bi-bag-check-fill"></i>
+                 </li>
+            </ul>
+       
+             </div>
+        </div>
+       </nav>
+    </div>
+
+    <!-- Section Accueil / Héros -->
+     <div id="accueil" class="hero">
+        <div>
+            <h1 class="display-3 fw-bold">Welcome to Woo's Grill</h1>
+            <a href="#" class="btn btn-primary">Voir le menu</a>
+        </div>
+
+     </div>
+     <!-- section Menu -->
+      <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Menu</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem">
+                        <img src="Images/Image1.jpg" class="card-img-top" alt="Sandwich burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Sandwich sauce burger</h5>
+                            <p class="card-text">Un délicieux sandwich au steak grillé à la perfection avec supplément bacon.</p>
+                            <a href="#" class="fw-bold text-warning text-decoration-none mb-2 d-block">Prix: 4 500 FCFA</a>
+                            <a href="#" class="btn btn-primary w-100">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>  
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem">
+                        <img src="Images/Image2.jpg" class="card-img-top" alt="Sandwich jambon fromage">
+                        <div class="card-body">
+                            <h5 class="card-title">Sandwich jambon fromage</h5>
+                            <p class="card-text">Un délicieux sandwich au jambon légèrement taosté à la perfection avec supplément fromage.</p>
+                            <a href="#" class="fw-bold text-warning text-decoration-none mb-2 d-block">Prix: 4 000 FCFA</a>
+                            <a href="#" class="btn btn-primary w-100">Ajouter au panier</a>
+                        </div>  
+                    </div>
+                </div>
+                <div class="col-md-3">      
+                    <div class="card" style="width: 18rem">
+                        <img src="Images/Image3.jpg" class="card-img-top" alt="Sandwich Double steak bacon">
+                        <div class="card-body">
+                            <h5 class="card-title">Sandwich Double steak bacon</h5>
+                            <p class="card-text">Un délicieux sandwich au double steak grillé à la perfection avec supplément bacon.</p>
+                            <a href="#" class="fw-bold text-warning text-decoration-none mb-2 d-block">Prix: 5 000 FCFA</a>
+                            <a href="#" class="btn btn-primary w-100">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">      
+                    <div class="card" style="width: 18rem">
+                        <img src="Images/Image4.jpg" class="card-img-top" alt="Sandwich Double Smash bacon">
+                        <div class="card-body">
+                            <h5 class="card-title">Sandwich Double smash bacon</h5>
+                            <p class="card-text">Un délicieux sandwich au double smash grillé à la perfection avec supplément bacon.</p>
+                            <a href="#" class="fw-bold text-warning text-decoration-none mb-2 d-block">Prix: 5 500 FCFA</a>
+                            <a href="#" class="btn btn-primary w-100">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+      </section>
+      <!-- section A propos de nous -->
+       <section id="apropos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">A Propos de Woo's Grill</h2>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="Images/Image8.jpg" class="img-fluid rounded shadow-lg" alt="Notre équipe">
+                </div>
+                <div class="col-lg-6">
+                    <p>Woo's Grill est né de la passion pour la cuisine grillée authentique. Depuis 2020, nous servons des sandwiches frais et savoureux à nos clients fidèles.</p>
+                    <p>Utilisant des ingrédients locaux de qualité, chaque plat est préparé avec soin pour offrir une expérience culinaire unique.</p>
+                    
+                </div>
+            </div>
+        </div>
+      </section>
+
+       </section>
+
+      <!-- Section Contact -->
+      <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-4">Contactez-nous</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Votre email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Votre message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+      </section>
+</div>
+<footer>
+    <div class="container text-center py-3">
+<p class="mb-0">&copy; 2024 Woo's Grill. Tous droits réservés.</p>
+        <div class="d-flex justify-content-center align-items-center mt-3">
+            <a href="https://facebook.com/woosgrill" target="_blank" rel="noopener" aria-label="Facebook" class="mx-3">
+                <i class="bi bi-facebook fs-1"></i>
+            </a>
+            <a href="https://instagram.com/woosgrill" target="_blank" rel="noopener" aria-label="Instagram" class="mx-3">
+                <i class="bi bi-instagram fs-1"></i>
+            </a>
+            <a href="https://twitter.com/woosgrill" target="_blank" rel="noopener" aria-label="Twitter" class="mx-3">
+                <i class="bi bi-twitter-x fs-1"></i>
+            </a>
+            <a href="https://linkedin.com/woosgrill" target="_blank" rel="noopener" aria-label="LinkedIn" class="mx-3">
+                <i class="bi bi-linkedin fs-1"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- pour avoir accès à Bootstrap V5 2ème lien -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
